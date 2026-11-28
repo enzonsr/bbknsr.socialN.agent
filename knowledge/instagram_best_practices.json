@@ -1,0 +1,54 @@
+{
+  "version": "1.1",
+  "source": "User-provided Instagram Best Practices screenshots, 2026-11-28; paraphrased, not a complete policy reference",
+  "groups": {
+    "creation": [
+      "Aim for at least 10 reels monthly as an observed growth pattern, not a guarantee.",
+      "Use carousels with contextual first-slide text.",
+      "Hook viewers in the first three seconds and sustain attention.",
+      "Cover relevant current events promptly with relevant keywords.",
+      "Write relevant, conversation-friendly captions.",
+      "Use relevant locations and trending hashtags.",
+      "Consider relevant trending audio with commercial rights.",
+      "Use good lighting, at least 720p and 30 fps."
+    ],
+    "trial_reels": [
+      "Experiment with non-followers first; 40% of creators increased reel frequency and 80% of that subgroup saw increased non-follower reach.",
+      "Tell a complete standalone story with a strong hook.",
+      "Compare trial reels with other trials or regular reels' non-follower views at comparable ages.",
+      "Experiment with new content rather than reposting.",
+      "Check recommendation eligibility and account status."
+    ],
+    "engagement": [
+      "Focus on viewing, likes, shares and comments.",
+      "Make content relatable and use humor when appropriate.",
+      "Consider authentic on-camera presence.",
+      "Reply to comments within a couple of days.",
+      "Use comments and DMs as inspiration."
+    ],
+    "reach": [
+      "Eligible content may reach followers and non-followers; engagement can expand distribution.",
+      "Try posting when followers are active.",
+      "Track long-term follower growth.",
+      "Expect normal variation in reach.",
+      "Collaborate with other creators."
+    ],
+    "monetization": [
+      "Consider income from fans, brands and Instagram.",
+      "Check eligibility in the professional dashboard.",
+      "Evaluate timing and realistic audience value."
+    ],
+    "partnership_ads": [
+      "Show the product clearly and demonstrate use.",
+      "Highlight one or two genuine features.",
+      "Preserve authentic personal style.",
+      "Tag the collaborating brand appropriately.",
+      "Check Facebook Page linkage."
+    ]
+  },
+  "missing": [
+    "Channels",
+    "Guidelines"
+  ],
+  "notes": "No ranking weights or guaranteed results inferred."
+}

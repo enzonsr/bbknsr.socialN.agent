@@ -1,0 +1,15 @@
+{
+  "business_id": "example",
+  "brand": "Example business",
+  "language": "en",
+  "timezone": "UTC",
+  "audience": [
+    "target customer"
+  ],
+  "products": [],
+  "goal": "qualified leads",
+  "voice": "professional",
+  "approved_claims": [],
+  "account": "your-business-account",
+  "publish_mode": "manual"
+}

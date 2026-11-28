@@ -43,3 +43,16 @@ The digest binds the caption, format, account, audio-rights declaration and medi
 The prototype uses Python's standard library. Contributions should identify upstream sources and their licenses, include synthetic fixtures and keep tokens, customer conversations and private catalog data out of the repository.
 
 [Meta Instagram API](https://www.postman.com/meta/instagram/documentation/6yqw8pt/instagram-api) · [YouTube chart changes](https://developers.google.com/youtube/v3/revision_history) · [YouTube upload](https://developers.google.com/youtube/v3/docs/videos/insert)
+
+## Instagram-first multi-business edition (knowledge v1.1)
+This project targets a reusable AI Instagram manager, with YouTube retained as an optional channel. The current runnable component is a local approval prototype, not a live autonomous manager.
+
+- [31 Instagram recommendations](knowledge/instagram_best_practices.json): six categories from supplied screenshots; Channels and Guidelines pending.
+- [Generic profile](profiles/business.example.json) and [foodservice pilot](profiles/foodservice.example.json): copy locally and customize audience, account, language, products and goal. Do not commit private business data.
+- [Development and live pilot roadmap](docs/instagram-agent-roadmap.md): research, original content, trial reels, engagement, analytics, collaboration and commercial controls.
+
+### Local pilot
+Clone this repository and install Python 3.11+. No external packages are needed for the review CLI. Load the skill and knowledge JSON into your drafting agent, supply your customized profile, request an original standalone reel and render it separately. Create the manifest described above, preview, approve as the trusted operator and hand off manually. Check Instagram account eligibility and audio rights before posting. Record results at comparable ages. No live API calls, automatic publishing, DMs or advertising are implemented. Keep the approval database separate from the drafting agent.
+
+### فارسی
+هدف پروژه مدیریت هوشمند اینستاگرام برای کسب‌وکارهای مختلف است. پروفایل نمونه را برای کسب‌وکار خود تنظیم کنید، محتوای اختصاصی بسازید و پس از کنترل کیفیت و تأیید مالک، به صورت دستی منتشر کنید. نسخه فعلی نمونه اولیه محلی است؛ اتصال زنده و یادگیری خودکار در نقشه راه قرار دارند.

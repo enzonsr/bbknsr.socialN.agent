@@ -1,0 +1,21 @@
+{
+  "business_id": "foodservice-pilot",
+  "brand": "Example foodservice supplier",
+  "language": "fa",
+  "timezone": "Asia/Tehran",
+  "audience": [
+    "restaurants",
+    "cafes"
+  ],
+  "products": [
+    "sliced black olives",
+    "sliced green olives",
+    "regular olives"
+  ],
+  "packaging": "full nominal 3 kg cans",
+  "goal": "qualified wholesale inquiries",
+  "voice": "professional",
+  "approved_claims": [],
+  "account": "your-business-account",
+  "publish_mode": "manual"
+}

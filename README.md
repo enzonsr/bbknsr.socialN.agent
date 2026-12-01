@@ -43,3 +43,14 @@ The digest binds the caption, format, account, audio-rights declaration and medi
 The prototype uses Python's standard library. Contributions should identify upstream sources and their licenses, include synthetic fixtures and keep tokens, customer conversations and private catalog data out of the repository.
 
 [Meta Instagram API](https://www.postman.com/meta/instagram/documentation/6yqw8pt/instagram-api) · [YouTube chart changes](https://developers.google.com/youtube/v3/revision_history) · [YouTube upload](https://developers.google.com/youtube/v3/docs/videos/insert)
+
+## BBK — Curiosity. Intelligence. Innovation.
+
+The current prototype is local-only; live integrations remain roadmap items. Preserve explicit operator approval before publishing.
+
+- Keep architecture, setup instructions and feature status accurate.
+- Document changes, risks, dependencies, licenses and test evidence in pull requests.
+- Keep credentials, personal data and production configuration out of source control.
+- Use least privilege, isolated test environments and explicit approval for releases or production changes.
+- Distinguish implemented features from planned work; never claim unexecuted tests passed.
+- Maintain version history and document breaking changes.
